@@ -1,0 +1,135 @@
+{
+  "kicker": "AI ENGINEERING  /  EXPLAINED",
+  "scenes": [
+    {
+      "voice": "Your agent can be hijacked by a web page.",
+      "lines": [
+        {
+          "t": "Your agent",
+          "size": 104,
+          "accent": true
+        },
+        {
+          "t": "can be",
+          "size": 104,
+          "accent": true
+        },
+        {
+          "t": "hijacked by",
+          "size": 104
+        },
+        {
+          "t": "a web page.",
+          "size": 104
+        }
+      ]
+    },
+    {
+      "voice": "When an agent reads a web page, that text enters its prompt. Hidden instructions can look like real commands.",
+      "lines": [
+        {
+          "t": "Page text enters",
+          "size": 76,
+          "accent": true
+        },
+        {
+          "t": "the prompt",
+          "size": 76
+        },
+        {
+          "t": "hidden commands look real",
+          "size": 54
+        }
+      ]
+    },
+    {
+      "voice": "That's prompt injection. The model can't reliably tell your instructions from the data it reads.",
+      "lines": [
+        {
+          "t": "Prompt injection",
+          "size": 84,
+          "accent": true
+        },
+        {
+          "t": "data can act like instructions",
+          "size": 52
+        }
+      ]
+    },
+    {
+      "voice": "So give agents least privilege. Limit their tools, and require human approval for risky actions like sending email or deleting data.",
+      "lines": [
+        {
+          "t": "Least privilege",
+          "size": 84,
+          "accent": true
+        },
+        {
+          "t": "approve risky actions",
+          "size": 60
+        }
+      ],
+      "code": "if tool.risky:\n  ask_human()\nelse:\n  run(tool)"
+    },
+    {
+      "voice": "Treat all fetched text as untrusted input, like a form field.",
+      "lines": [
+        {
+          "t": "Fetched text",
+          "size": 84,
+          "accent": true
+        },
+        {
+          "t": "is untrusted input",
+          "size": 68
+        }
+      ]
+    },
+    {
+      "voice": "Do your agents ask before risky actions? Tell me in the comments.",
+      "lines": [
+        {
+          "t": "Do your agents ask first?",
+          "size": 66,
+          "accent": true
+        },
+        {
+          "t": "Tell me in the comments",
+          "size": 60
+        }
+      ]
+    },
+    {
+      "voice": "Save this before you give an agent real tools.",
+      "lines": [
+        {
+          "t": "Save this",
+          "size": 100,
+          "accent": true
+        },
+        {
+          "t": "before agents get real tools",
+          "size": 52
+        }
+      ]
+    },
+    {
+      "voice": "If this helped, follow, like, share, and subscribe.",
+      "lines": [
+        {
+          "t": "Follow",
+          "size": 100,
+          "accent": true
+        },
+        {
+          "t": "Like  /  Share",
+          "size": 80
+        },
+        {
+          "t": "Subscribe",
+          "size": 80
+        }
+      ]
+    }
+  ]
+}
