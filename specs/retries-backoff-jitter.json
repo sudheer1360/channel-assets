@@ -1,0 +1,22 @@
+{
+  "kicker": "BACKEND  /  EXPLAINED",
+  "scenes": [
+    {"voice": "Why do 3 retries with a one second delay still crash your API?",
+     "lines": [{"t": "3 retries", "size": 112, "accent": true}, {"t": "1 second delay", "size": 96}, {"t": "still crashes your API?", "size": 60}]},
+    {"voice": "Because every client fails at the same moment, then retries at the same moment. The server gets hit in waves.",
+     "lines": [{"t": "Same moment", "size": 104, "accent": true}, {"t": "every client retries together", "size": 56}, {"t": "the server gets hit in waves", "size": 56}]},
+    {"voice": "Fix one: exponential backoff. Wait one second, then two, then four. Each retry waits longer.",
+     "lines": [{"t": "Backoff", "size": 104, "accent": true}, {"t": "wait longer each time", "size": 60}],
+     "code": "delay = 1 * 2 ** attempt\n// 1s, 2s, 4s, 8s"},
+    {"voice": "Fix two: jitter. Add a random amount to each wait, so clients stop retrying in lockstep.",
+     "lines": [{"t": "Jitter", "size": 104, "accent": true}, {"t": "randomize every wait", "size": 60}],
+     "code": "wait = random(0, delay)\n// retries spread out"},
+    {"voice": "Cap the attempts. Only retry timeouts, 503 and 429, never a 400. And only if the request is safe to repeat.",
+     "lines": [{"t": "Cap it", "size": 104, "accent": true}, {"t": "retry timeouts, 503, 429", "size": 52},
+               {"t": "never a 400", "size": 52}, {"t": "only if safe to repeat", "size": 52}]},
+    {"voice": "Backoff, jitter, or both? Tell me in the comments. Save this for your next outage.",
+     "lines": [{"t": "Backoff, jitter,", "size": 84}, {"t": "or both?", "size": 96, "accent": true}, {"t": "save for your next outage", "size": 52}]},
+    {"voice": "If this helped, follow, like, share, and subscribe.",
+     "lines": [{"t": "Follow", "size": 100, "accent": true}, {"t": "Like  /  Share", "size": 80}, {"t": "Subscribe", "size": 80}]}
+  ]
+}

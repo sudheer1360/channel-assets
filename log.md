@@ -21,3 +21,4 @@ One line per video. The weekly task reads this to know what is already made. New
 | ai-agent-loop | ai-agent-loop | videos/ai-agent-loop.mp4 | 2026-11-07 10:00 | 2026-11-07 16:00 | Scheduled in Metricool | trending |
 | race-conditions-optimistic-locking | race-conditions-optimistic-locking | videos/race-conditions-optimistic-locking.mp4 | 2026-11-08 10:00 | 2026-11-08 16:00 | Scheduled in Metricool | classic |
 | prompt-injection-agents | prompt-injection-agents | videos/prompt-injection-agents.mp4 | 2026-11-09 10:00 | 2026-11-09 16:00 | Scheduled in Metricool | trending |
+| retries-backoff-jitter | retries-backoff-jitter | videos/retries-backoff-jitter.mp4 | 2026-12-01 18:00 | 2026-12-01 16:00 | Scheduled in Metricool (same-day, on request) | classic | Why do 3 retries with a one second delay still crash your API? (hookscore 51) |
