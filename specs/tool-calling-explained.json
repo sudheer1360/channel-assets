@@ -1,0 +1,20 @@
+{
+  "kicker": "AI ENGINEERING  /  EXPLAINED",
+  "scenes": [
+    {"voice": "Your LLM never actually calls your function. Here's what really happens.",
+     "lines": [{"t": "The model never", "size": 110, "accent": true}, {"t": "calls your function.", "size": 100}]},
+    {"voice": "The model only returns a request. A function name and some arguments, as plain text.",
+     "lines": [{"t": "It returns a request", "size": 72, "accent": true}, {"t": "name + arguments", "size": 60}],
+     "code": "{\"name\": \"get_weather\",\n \"args\": {\"city\": \"Pune\"}}"},
+    {"voice": "Your code reads that, runs the function, and sends the result back to the model.",
+     "lines": [{"t": "Your code runs it", "size": 80, "accent": true}, {"t": "then returns the result", "size": 60}]},
+    {"voice": "Then the model writes the final answer. And treat those arguments like user input. Validate them before you run anything.",
+     "lines": [{"t": "Validate the arguments", "size": 72, "accent": true}, {"t": "treat them as user input", "size": 56}]},
+    {"voice": "Do you validate your tool arguments? Tell me in the comments.",
+     "lines": [{"t": "Do you validate", "size": 80, "accent": true}, {"t": "tool arguments?", "size": 80}, {"t": "Tell me in the comments", "size": 52}]},
+    {"voice": "Save this for the next time a tool call breaks.",
+     "lines": [{"t": "Save this", "size": 100, "accent": true}, {"t": "for when a tool call breaks", "size": 52}]},
+    {"voice": "If this helped, follow, like, share, and subscribe.",
+     "lines": [{"t": "Follow", "size": 100, "accent": true}, {"t": "Like  /  Share", "size": 80}, {"t": "Subscribe", "size": 80}]}
+  ]
+}
