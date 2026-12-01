@@ -22,3 +22,4 @@ One line per video. The weekly task reads this to know what is already made. New
 | race-conditions-optimistic-locking | race-conditions-optimistic-locking | videos/race-conditions-optimistic-locking.mp4 | 2026-11-08 10:00 | 2026-11-08 16:00 | Scheduled in Metricool | classic |
 | prompt-injection-agents | prompt-injection-agents | videos/prompt-injection-agents.mp4 | 2026-11-09 10:00 | 2026-11-09 16:00 | Scheduled in Metricool | trending |
 | retries-backoff-jitter | retries-backoff-jitter | videos/retries-backoff-jitter.mp4 | 2026-12-01 18:00 | 2026-12-01 16:00 | Scheduled in Metricool (same-day, on request) | classic | Why do 3 retries with a one second delay still crash your API? (hookscore 51) |
+| tool-calling-explained | videos/tool-calling-explained.mp4 | 2026-12-02 10:00 | 2026-12-02 16:00 | Scheduled in Metricool | trending | Your LLM never actually calls your function. Here's what really happens. (hookscore 55, WORKABLE, The Impossible Claim) |
