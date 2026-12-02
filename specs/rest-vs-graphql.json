@@ -1,0 +1,20 @@
+{
+  "kicker": "BACKEND  /  EXPLAINED",
+  "scenes": [
+    {"voice": "You don't need GraphQL until your REST API sends data nobody asked for.",
+     "lines": [{"t": "Do you need", "size": 100, "accent": true}, {"t": "GraphQL?", "size": 120}]},
+    {"voice": "That's overfetching. REST returns a fixed shape, so a screen needing three fields might get fifty.",
+     "lines": [{"t": "Overfetching", "size": 84, "accent": true}, {"t": "fixed shape, extra fields", "size": 56}]},
+    {"voice": "One screen can need three calls too. With GraphQL, the client asks for exactly the fields it wants, in one request.",
+     "lines": [{"t": "Ask for what you need", "size": 68, "accent": true}, {"t": "one request", "size": 56}],
+     "code": "{ user(id: 1) {\n  name\n  avatar\n} }"},
+    {"voice": "The tradeoff: HTTP caching gets harder, and one bad query can be expensive. For a simple CRUD API, plain REST is enough.",
+     "lines": [{"t": "The tradeoff", "size": 84, "accent": true}, {"t": "harder caching", "size": 60}, {"t": "simple API? REST is enough", "size": 52}]},
+    {"voice": "Which one do you use? Tell me in the comments.",
+     "lines": [{"t": "REST or GraphQL?", "size": 80, "accent": true}, {"t": "Tell me in the comments", "size": 52}]},
+    {"voice": "Save this for your next API design review.",
+     "lines": [{"t": "Save this", "size": 100, "accent": true}, {"t": "for your next API review", "size": 52}]},
+    {"voice": "If this helped, follow, like, share, and subscribe.",
+     "lines": [{"t": "Follow", "size": 100, "accent": true}, {"t": "Like  /  Share", "size": 80}, {"t": "Subscribe", "size": 80}]}
+  ]
+}
