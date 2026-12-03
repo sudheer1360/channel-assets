@@ -1,0 +1,20 @@
+{
+  "kicker": "AI ENGINEERING  /  EXPLAINED",
+  "scenes": [
+    {"voice": "Most RAG apps fail before the model even sees your question.",
+     "lines": [{"t": "RAG fails", "size": 120, "accent": true}, {"t": "before the model", "size": 100}, {"t": "sees your question", "size": 100}]},
+    {"voice": "RAG means search first. Find the relevant text, paste it into the prompt, then the model answers from it.",
+     "lines": [{"t": "Search first", "size": 80, "accent": true}, {"t": "then paste into the prompt", "size": 56}],
+     "code": "chunks = search(question, k=3)\nprompt = question + chunks\nanswer = llm(prompt)"},
+    {"voice": "If the search returns the wrong chunks, the model answers from the wrong text. That's the real bug.",
+     "lines": [{"t": "Wrong chunks in", "size": 80, "accent": true}, {"t": "wrong answer out", "size": 80}]},
+    {"voice": "And don't use it for small data. If your docs fit in the context window, just paste them in.",
+     "lines": [{"t": "Small docs?", "size": 80, "accent": true}, {"t": "skip RAG, paste them in", "size": 56}]},
+    {"voice": "Do you check what your search returns? Tell me in the comments.",
+     "lines": [{"t": "Do you check", "size": 80, "accent": true}, {"t": "what search returns?", "size": 80}, {"t": "Tell me in the comments", "size": 52}]},
+    {"voice": "Save this for the next time your bot answers wrong.",
+     "lines": [{"t": "Save this", "size": 100, "accent": true}, {"t": "for when your bot answers wrong", "size": 48}]},
+    {"voice": "If this helped, follow, like, share, and subscribe.",
+     "lines": [{"t": "Follow", "size": 100, "accent": true}, {"t": "Like  /  Share", "size": 80}, {"t": "Subscribe", "size": 80}]}
+  ]
+}
