@@ -1,0 +1,21 @@
+{
+  "kicker": "BACKEND  /  EXPLAINED",
+  "scenes": [
+    {"voice": "Node.js has one thread. Your database call won't block it. Your loop will.",
+     "lines": [{"t": "One thread", "size": 120, "accent": true}, {"t": "DB call: fine", "size": 100}, {"t": "Your loop: blocks", "size": 100}]},
+    {"voice": "Here's the event loop. Node starts the database call, then moves on. When it finishes, the callback gets queued.",
+     "lines": [{"t": "Start it, move on", "size": 72, "accent": true}, {"t": "callback runs later", "size": 56}],
+     "code": "db.query(sql, (err, rows) => {\n  // runs later\n});\nconsole.log('runs first');"},
+    {"voice": "But your own JavaScript runs on that one thread. A heavy loop means no other request gets served until it ends.",
+     "lines": [{"t": "Heavy loop", "size": 80, "accent": true}, {"t": "every request waits", "size": 64}],
+     "code": "for (let i=0; i<1e10; i++) {}\n// every request waits"},
+    {"voice": "The fix: move heavy work to a worker thread or another process. Or split it into small chunks.",
+     "lines": [{"t": "Heavy CPU work?", "size": 80, "accent": true}, {"t": "worker thread or", "size": 56}, {"t": "separate process", "size": 56}]},
+    {"voice": "Do you ever check for blocking code? Tell me in the comments.",
+     "lines": [{"t": "Ever checked for", "size": 80, "accent": true}, {"t": "blocking code?", "size": 80}, {"t": "Tell me in the comments", "size": 52}]},
+    {"voice": "Save this for the next time your server freezes.",
+     "lines": [{"t": "Save this", "size": 100, "accent": true}, {"t": "for when your server freezes", "size": 48}]},
+    {"voice": "If this helped, follow, like, share, and subscribe.",
+     "lines": [{"t": "Follow", "size": 100, "accent": true}, {"t": "Like  /  Share", "size": 80}, {"t": "Subscribe", "size": 80}]}
+  ]
+}
