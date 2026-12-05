@@ -1,0 +1,21 @@
+{
+  "kicker": "AI ENGINEERING  /  EXPLAINED",
+  "scenes": [
+    {"voice": "Before you ship AI-written code, check these three things first.",
+     "lines": [{"t": "Shipping AI code?", "size": 110, "accent": true}, {"t": "check these 3 things", "size": 100}]},
+    {"voice": "Here are the three checks. One, auth. Does every route verify who's calling, and what they own?",
+     "lines": [{"t": "1. Auth", "size": 80, "accent": true}, {"t": "who's calling, what they own", "size": 52}],
+     "code": "app.get('/orders/:id',\n  requireAuth,\n  checkOwner,\n  handler)"},
+    {"voice": "Two, input. Never trust what the client sends. Validate it, and use parameterized queries.",
+     "lines": [{"t": "2. Input", "size": 80, "accent": true}, {"t": "validate, parameterize", "size": 56}],
+     "code": "-- good\nWHERE id = $1\n-- bad\nWHERE id = ' + id"},
+    {"voice": "Three, secrets. Keys don't belong in code. Load them from environment variables, and never commit them.",
+     "lines": [{"t": "3. Secrets", "size": 80, "accent": true}, {"t": "env vars, never in code", "size": 56}]},
+    {"voice": "Which check does your AI skip most? Tell me in the comments.",
+     "lines": [{"t": "Which check", "size": 80, "accent": true}, {"t": "does AI skip most?", "size": 80}, {"t": "Tell me in the comments", "size": 52}]},
+    {"voice": "The code runs, but you still own what ships. Save this for your next code review.",
+     "lines": [{"t": "Save this", "size": 100, "accent": true}, {"t": "for your next code review", "size": 52}]},
+    {"voice": "If this helped, follow, like, share, and subscribe.",
+     "lines": [{"t": "Follow", "size": 100, "accent": true}, {"t": "Like  /  Share", "size": 80}, {"t": "Subscribe", "size": 80}]}
+  ]
+}
