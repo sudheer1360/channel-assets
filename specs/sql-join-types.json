@@ -1,0 +1,20 @@
+{
+  "kicker": "BACKEND  /  EXPLAINED",
+  "scenes": [
+    {"voice": "Your report is missing customers. Your INNER JOIN is the reason.",
+     "lines": [{"t": "Missing rows?", "size": 110, "accent": true}, {"t": "INNER JOIN?", "size": 100}]},
+    {"voice": "Here's INNER versus LEFT. An INNER JOIN keeps only the rows that match on both sides. No match, no row.",
+     "lines": [{"t": "INNER JOIN", "size": 90, "accent": true}, {"t": "matches only", "size": 64}, {"t": "no match, no row", "size": 56}]},
+    {"voice": "A LEFT JOIN keeps every row from the left table, and fills the missing columns with NULL.",
+     "lines": [{"t": "LEFT JOIN", "size": 80, "accent": true}, {"t": "keeps every user", "size": 56}],
+     "code": "SELECT u.name, o.id\nFROM users u\nLEFT JOIN orders o\n  ON o.user_id = u.id;"},
+    {"voice": "Want only matches? Use INNER. Need every left row, like all customers in a report? Use LEFT.",
+     "lines": [{"t": "Only matches: INNER", "size": 64, "accent": true}, {"t": "Keep all left rows: LEFT", "size": 64}]},
+    {"voice": "Which one do you reach for first? Tell me in the comments.",
+     "lines": [{"t": "INNER or LEFT?", "size": 90, "accent": true}, {"t": "Tell me in the comments", "size": 52}]},
+    {"voice": "Save this for your next report query.",
+     "lines": [{"t": "Save this", "size": 100, "accent": true}, {"t": "for your next report query", "size": 48}]},
+    {"voice": "If this helped, follow, like, share, and subscribe.",
+     "lines": [{"t": "Follow", "size": 100, "accent": true}, {"t": "Like  /  Share", "size": 80}, {"t": "Subscribe", "size": 80}]}
+  ]
+}
