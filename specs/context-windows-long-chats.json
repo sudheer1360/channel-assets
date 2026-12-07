@@ -1,0 +1,22 @@
+{
+  "kicker": "AI ENGINEERING  /  EXPLAINED",
+  "scenes": [
+    {"voice": "Long chat, wrong answer? Your model never saw your first message. Here's why.",
+     "lines": [{"t": "Long chat,", "size": 110, "accent": true}, {"t": "wrong answer?", "size": 110}, {"t": "it never saw message 1", "size": 56}]},
+    {"voice": "Every model has a context window. That's the most text it can read in one request.",
+     "lines": [{"t": "Context window", "size": 84, "accent": true}, {"t": "max text per request", "size": 56}]},
+    {"voice": "Chat apps resend the history every turn. If it grows too long, they trim the oldest messages.",
+     "lines": [{"t": "Resent every turn", "size": 72, "accent": true}, {"t": "oldest gets trimmed", "size": 56}],
+     "code": "history = [m1, m2, ... m40]\nsend(history[-N:])"},
+    {"voice": "Once a message is trimmed, the model can't see it. So it can't remember it.",
+     "lines": [{"t": "Trimmed = invisible", "size": 76, "accent": true}, {"t": "not forgotten, just gone", "size": 52}]},
+    {"voice": "The fix: summarize old turns, and keep the important facts near the top.",
+     "lines": [{"t": "The fix", "size": 84, "accent": true}, {"t": "summarize old turns", "size": 60}, {"t": "pin key facts", "size": 60}]},
+    {"voice": "How long do your chats get before they drift? Tell me in the comments.",
+     "lines": [{"t": "How long before", "size": 80, "accent": true}, {"t": "your chat drifts?", "size": 80}, {"t": "Tell me in the comments", "size": 52}]},
+    {"voice": "Save this for the next time your bot forgets.",
+     "lines": [{"t": "Save this", "size": 100, "accent": true}, {"t": "for when your bot forgets", "size": 52}]},
+    {"voice": "If this helped, follow, like, share, and subscribe.",
+     "lines": [{"t": "Follow", "size": 100, "accent": true}, {"t": "Like  /  Share", "size": 80}, {"t": "Subscribe", "size": 80}]}
+  ]
+}
